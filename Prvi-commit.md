@@ -1,0 +1,2 @@
+Inicijalizovanje pocetnog stanja programa, pozadine i koordinatnog sistema. 
+Plan za sledecu nedelju je formiranje prvog dela staze. ![1. screenshot](https://github.com/MATF-RG18/RG9-diamond-cliff/blob/master/Screenshots/Screenshot%20from%202018-11-17%2023-30-51.png)
