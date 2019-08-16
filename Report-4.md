@@ -6,3 +6,4 @@
 
 ## Plan za sledeci report:
 * Proveravanje kolizije
+* Ubacivanje tekstura
