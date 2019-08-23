@@ -8,4 +8,4 @@
 
 ## Plan za sledeci
 * Ubaciti skor
-* Dodati ekran za pocetak i kraj igrice
+* Napraviti coveka umesto loptice
